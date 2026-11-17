@@ -48903,13 +48903,13 @@
    {
     "nl": "Ik ga vandaag niet.",
     "opts": [
-     "Ek gaan nie vandag nie.",
+     "Ek gaan vandag nie.",
      "Ek nie gaan vandag nie.",
      "Ek gaan vandag nie nie.",
      "Nie ek gaan vandag."
     ],
     "a": 0,
-    "expl": "nie … nie rondom de rest van de zin."
+    "expl": "Vandag staat vóór nie en er volgt niets meer, dus één nie. 'Ek gaan nie vandag nie' betekent: niet vandaag, maar een andere dag."
    },
    {
     "nl": "Dat is niet waar.",
@@ -53924,7 +53924,7 @@
    },
    {
     "nl": "Hij komt morgen niet.",
-    "af": "Hy kom nie môre nie.",
+    "af": "Hy kom môre nie.",
     "s": [
      [
       "vnw",
@@ -53935,13 +53935,13 @@
       "Hy *kom* morgen niet."
      ],
      [
-      "nie",
-      "Hy kom *nie* morgen *nie*.",
-      "De eerste nie staat direct na het werkwoord, de tweede sluit de zin af."
+      "sp",
+      "Hy kom *môre* niet."
      ],
      [
-      "sp",
-      "Hy kom nie *môre* nie."
+      "nie",
+      "Hy kom môre *nie*.",
+      "Niet → nie. Er volgt niets meer, dus één nie is genoeg. Let op: 'Hy kom nie môre nie' betekent iets anders: niet morgen, maar een andere dag."
      ]
     ]
    },
@@ -54294,7 +54294,7 @@
    },
    {
     "nl": "Het regent vandaag niet.",
-    "af": "Dit reën nie vandag nie.",
+    "af": "Dit reën vandag nie.",
     "s": [
      [
       "dit",
@@ -54307,7 +54307,8 @@
      ],
      [
       "nie",
-      "Dit reën *nie* vandag *nie*."
+      "Dit reën vandag *nie*.",
+      "Vandag staat vóór nie en er volgt niets meer, dus één nie. 'Dit reën nie vandag nie' zou betekenen: niet vandaag, maar wel een andere dag."
      ]
     ]
    },
@@ -54784,7 +54785,7 @@
      "Daar sit 'n geitjie teen die muur.",
      "Er zit een gekko op de muur."
     ],
-    "tip": "Een jong geitje is 'n 'bokkie'."
+    "tip": "Een geit is 'n 'bok', een geitje (jonge geit) 'n 'bokkie'."
    },
    {
     "af": "bees",
