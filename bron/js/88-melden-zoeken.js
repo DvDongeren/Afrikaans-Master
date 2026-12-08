@@ -34,7 +34,7 @@ function calendar(){const W=26,g=S.goal,today=new Date();today.setHours(12,0,0,0
   for(let d=0;d<7;d++){const dt=new Date(start.getTime()+(w*7+d)*DAY);if(dt>today){cells+='<i class="fut"></i>';continue}
    const ds=fmt(dt),n=S.days[ds]||0,l=!n?0:n<g/2?1:n<g?2:3,fz=!n&&FZ.has(ds);cells+=`<i class="${fz?'frz':'l'+l}" title="${wd[d]} ${dt.getDate()} ${md[dt.getMonth()]}: ${fz?'rustdag gebruikt':n+' '+(n===1?'kaart':'kaarten')}"></i>`}}
  return`<div class="cal-stats"><div><div class="big">${streak()}</div><div class="muted">dagen op rij</div></div><div><div class="big">${longestStreak()}</div><div class="muted">langste reeks</div></div><div><div class="big">${active}</div><div class="muted">actieve dagen</div></div></div>
- <div class="cal" id="cal"><div class="cal-m" style="grid-template-columns:repeat(${W},var(--c))">${months}</div><div class="cal-g" style="grid-template-columns:repeat(${W},var(--c))" role="img" aria-label="Kalender van de laatste ${W} weken: ${active} actieve dagen">${cells}</div></div>
+ <div class="cal" id="cal" tabindex="0" role="region" aria-label="Activiteitenkalender, opzij te scrollen"><div class="cal-m" style="grid-template-columns:repeat(${W},var(--c))">${months}</div><div class="cal-g" style="grid-template-columns:repeat(${W},var(--c))" role="img" aria-label="Kalender van de laatste ${W} weken: ${active} actieve dagen">${cells}</div></div>
  <div class="cal-leg muted"><span>Minder</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><span>Doel gehaald</span></div>`}
 
 /* ---------- overal zoeken ---------- */

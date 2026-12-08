@@ -252,7 +252,9 @@ nav button.desk{display:none}
  nav button,nav button.desk{display:flex;flex:none;flex-direction:row;gap:12px;padding:11px 14px;font-size:.98rem;border-radius:12px;justify-content:flex-start}
  nav button:hover{background:var(--sunk)}
  nav button.on{background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.06)}
- nav button.on::before{top:10px;bottom:10px;left:0;width:3px;height:auto;border-radius:0 3px 3px 0}
+ nav button.on::before{display:none}
+ nav button.on{color:var(--af);font-weight:650}
+ nav button.on svg{color:var(--af)}
  nav svg{width:22px;height:22px}
  #app{padding:44px 40px 60px}
  #app.focus{max-width:680px}
@@ -500,6 +502,7 @@ label.btn{cursor:pointer}
  /* twee kolommen (inzicht) en les: uitleg links, voorbeelden rechts */
  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;align-items:start}
  .split>div>.sec:first-child{margin-top:16px}
+ .topicstats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 32px}.topicstats>*{margin:0!important}
  .lsplit{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"rule ex" "btn ex";grid-template-rows:auto 1fr;gap:0 32px;align-items:start}
  .lsplit .rule{grid-area:rule}.lsplit .lex{grid-area:ex}.lsplit>.btn{grid-area:btn}
  .lsplit .lex>.sec{margin-top:16px}
@@ -588,7 +591,7 @@ label.btn{cursor:pointer}
 .szgrid{display:grid;gap:10px}
 .sztile{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
 .sztile.on{box-shadow:inset 0 0 0 2px var(--gold)}.sztile.done{box-shadow:inset 0 0 0 2px var(--af)}
-.sztile.off{opacity:.75}.sztile h2{margin:0}
+.sztile h2{margin:0}
 @media (min-width:960px){.szgrid{grid-template-columns:1fr 1fr 1fr}}
 /* zoekknop bij een selectie */
 #selz{position:absolute;z-index:45;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:var(--btn);color:var(--btni);font-weight:600;font-size:.9rem;box-shadow:0 8px 24px rgba(0,0,0,.22);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -652,3 +655,13 @@ body:has(#sheet) #mstoast,body:has(#sheet) #toast{visibility:hidden}
 .omz .af{font-size:1.15rem;margin:2px 0 4px}.omz mark,.tip mark{background:var(--golds);color:inherit;border-radius:4px;padding:0 3px}
 .zin-area .chip{touch-action:none}.zin-area .chip.drag{position:relative;z-index:5;box-shadow:0 6px 18px rgb(0 0 0/.22);cursor:grabbing}
 .zin-area .chip.okc{background:var(--ok);border-color:var(--ok);opacity:1}.zin-area .chip.badc{background:var(--bad);border-color:var(--bad);opacity:1}
+
+.cal:focus-visible{outline:2px solid var(--af);outline-offset:4px;border-radius:6px}
+
+/* lange woorden (skottelgoedwasser) blijven naast de luisterknop */
+.entry .grow{min-width:0}.entry .af{overflow-wrap:anywhere}
+@media (max-width:480px){.entry .af{font-size:min(2rem,7.4vw)}}
+
+/* telefoon: de onderwerpenstrook loopt door tot de schermrand, zodat het duidelijk een veegstrook is */
+@media (max-width:592px){.topics{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:none;mask-image:none}.topics .topic{width:clamp(104px,calc((100vw - 32px) / 2.6),150px)}}
+@media (max-width:592px){.chips:not(.wrap){margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}}

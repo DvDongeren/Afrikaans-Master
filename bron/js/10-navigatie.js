@@ -48,7 +48,7 @@ const CATI={"Basis & zinnen": "<path d=\"M4 5h16v10H9l-5 4z\"/><path d=\"M8 9h8M
 const catIcon=c=>ic(CATI[c]||CATI.Vocabulaire);
 const catHue=c=>['h-af','h-nl','h-gold'][[...c].reduce((a,ch)=>a+ch.charCodeAt(0),0)%3];
 const back=(a,l)=>`<button class="back" data-a="${a}">${I.back}${l}</button>`;
-const topbar=(i,n,a='back')=>`<div class="top"><button class="x" data-a="${a}" aria-label="Stoppen">${I.x}</button><div class="bar"><i style="width:${i/n*100}%"></i></div><span class="muted" style="font-variant-numeric:tabular-nums">${Math.min(i+1,n)} / ${n}</span></div>`;
+const topbar=(i,n,a='back')=>`<h1 class="sr">${esc(VNAME[view]||'Oefening')}</h1><div class="top"><button class="x" data-a="${a}" aria-label="Stoppen">${I.x}</button><div class="bar"><i style="width:${i/n*100}%"></i></div><span class="muted" style="font-variant-numeric:tabular-nums">${Math.min(i+1,n)} / ${n}</span></div>`;
 const spk=(t,cls='')=>`<button class="icon ${cls}" data-sp="${esc(t)}" aria-label="Uitspraak">${I.spk}</button>`;
 /* Nederlandse vertaling van de voorbeeldzin, onder de Afrikaanse zin. */
 const exnl=c=>c.vbnl?`<p class="exnl">${esc(c.vbnl)}</p>`:'';

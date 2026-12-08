@@ -51,4 +51,5 @@ V.inzicht=()=>{const now=Date.now(),E=Object.entries(S.srs),m=byId(),start=new D
  <h2 class="sec">Tempo</h2><div class="card"><p>${est}</p></div>
  </div><div><h2 class="sec">Per niveau</h2><div class="card stack">${lv.map(o=>`<div><div class="row sp"><b>${esc(lvd(o.k))}</b><span class="muted small">${o.st} / ${o.tot} gestart · ${o.ma} beheerst</span></div>${bar(o)}</div>`).join('')}<p class="muted small"><span class="key st"></span>gestart <span class="key ma"></span>beheerst</p></div>
  ${hard.length?`<h2 class="sec">Lastigste onderwerpen</h2><div class="list">${hard.map(o=>row(`data-icat="${esc(o.k)}"`,catIcon(o.k),esc(o.k),`${o.st} gestart · ${Math.round(o.ma/o.st*100)}% beheerst`)).join('')}</div>`:''}
- <h2 class="sec">Per onderwerp</h2><div class="card stack">${sorted.map(o=>`<div><div class="row sp"><span class="row" style="gap:8px"><span class="ti sm ${catHue(o.k)}">${catIcon(o.k)}</span>${esc(o.k)}</span><span class="muted small">${o.st} / ${o.tot}</span></div>${bar(o)}</div>`).join('')}</div></div></div>`)};
+ </div></div>
+ <h2 class="sec">Per onderwerp</h2><div class="card stack topicstats">${sorted.map(o=>`<div><div class="row sp"><span class="row" style="gap:8px"><span class="ti sm ${catHue(o.k)}">${catIcon(o.k)}</span>${esc(o.k)}</span><span class="muted small">${o.st} / ${o.tot}</span></div>${bar(o)}</div>`).join('')}</div>`)};
