@@ -665,3 +665,15 @@ body:has(#sheet) #mstoast,body:has(#sheet) #toast{visibility:hidden}
 /* telefoon: de onderwerpenstrook loopt door tot de schermrand, zodat het duidelijk een veegstrook is */
 @media (max-width:592px){.topics{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:none;mask-image:none}.topics .topic{width:clamp(104px,calc((100vw - 32px) / 2.6),150px)}}
 @media (max-width:592px){.chips:not(.wrap){margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}}
+
+/* Web Interface Guidelines: tikken zonder dubbeltik-zoom, vensters die binnen het scherm blijven, zichtbare hover op desktop */
+button,a,summary,label,select,input,textarea,[data-a]{touch-action:manipulation}
+.sheet{max-height:calc(100dvh - 16px);overflow-y:auto;overscroll-behavior:contain}
+@media (hover:hover) and (pointer:fine){
+ .btn{transition:transform .12s,filter .15s}.btn:hover{filter:brightness(1.12)}
+ [data-theme=dark] .btn:hover{filter:brightness(.9)}
+ .chip:not(.on):hover,.opt:not([disabled]):hover,.x:hover{background:color-mix(in srgb,var(--surface) 90%,var(--ink))}
+ .icon:hover{background:color-mix(in srgb,var(--afs) 80%,var(--af))}
+ .chip.on:hover{filter:brightness(1.12)}
+ .seg .chip:not(.on):hover{background:color-mix(in srgb,var(--sunk) 60%,transparent)}
+}

@@ -15,7 +15,7 @@ const CG=L(()=>{const m=new Map(),bad=new Set();for(const c of CARDS){const k=c.
 const wordRe=/('n(?!\p{L})|\p{L}+(?:['’-]\p{L}+)*)/gu;
 function gloss(w,x){const k=w.toLowerCase();return k==="'n"?'een':x.g[k]||Y().G0[k]||CG().get(k)||null}
 /* Eén zin van een verhaal met tikbare woorden. */
-const storyP=(p,i,tr)=>`<p data-i="${i}">${p[0].split(wordRe).map((t,j)=>j%2?`<span class="w" data-w="${esc(t)}">${esc(t)}</span>`:esc(t)).join('')}${spk(p[0],'sm')}${tr?`<span class="nl">${esc(p[1])}</span>`:''}</p>`;
+const storyP=(p,i,tr)=>`<p data-i="${i}" lang="af">${p[0].split(wordRe).map((t,j)=>j%2?`<span class="w" data-w="${esc(t)}">${esc(t)}</span>`:esc(t)).join('')}${spk(p[0],'sm')}${tr?`<span class="nl" lang="nl">${esc(p[1])}</span>`:''}</p>`;
 V.story=()=>{const x=Y().ST.find(z=>z.id===st.id);if(!x)return go('stories');if(st.lm)return storyListen(x);
  const html=x.s.map((p,i)=>storyP(p,i,st.tr)).join('');
  draw(`<div class="row sp">${back('back','Verhaaltjes')}<span class="row" style="gap:8px;margin-top:-14px">${canSpeak()?`<button class="chip" id="lm">${I.ear}Luisteren</button>`:''}<button class="chip ${st.tr?'on':''}" id="tt">Vertaling</button></span></div><h1>${esc(x.t)}</h1><p class="muted" style="margin:8px 0 16px">${lvd(x.niv)} · tik op een woord voor de vertaling</p>
@@ -64,7 +64,7 @@ V.luister=()=>{
  const r=st.res;
  draw(`${topbar(st.i,n,'oef')}<div class="card q"><div class="lbl">Luister en typ</div><div class="row" style="justify-content:center;gap:14px;margin-top:12px"><button class="icon" style="width:72px;height:72px" id="lp" aria-label="Afspelen">${I.spk}</button><button class="chip" id="ls2">Langzaam</button></div></div>
  ${r?`<div class="card stack" style="margin-top:12px"><div class="lbl">${r.ok?(r.acc?'Goed, maar let op de accenten':'Helemaal goed!'):'Zo moest het:'}</div><div class="af dict" style="font-size:1.2rem;line-height:1.6">${r.html}</div><div class="nl">${esc(u.nl)}</div>${r.ok&&!r.acc?'':`<div class="muted">Jij typte: ${esc(r.typed)||'(niets)'}</div>`}${r.ok&&!r.acc||!r.typed?'':`<div class="muted small">Onderstreept: de letters die anders moesten.${r.extra.length?' Te veel: '+esc(r.extra.join(', '))+'.':''}</div>`}</div><button class="btn" id="ln" style="margin-top:12px">${st.i+1<n?'Volgende':'Klaar'}</button>`
- :`<form id="lf" style="margin-top:12px"><input type="text" id="la" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ wat je hoort" aria-label="Wat hoor je?">${accRow('la')}<div class="row" style="margin-top:10px"><button type="button" class="btn ghost" id="lsk">Weet ik niet</button><button class="btn" type="submit">Controleer</button></div></form>`}`);
+ :`<form id="lf" style="margin-top:12px"><input type="text" id="la" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ wat je hoort…" aria-label="Wat hoor je?">${accRow('la')}<div class="row" style="margin-top:10px"><button type="button" class="btn ghost" id="lsk">Weet ik niet</button><button class="btn" type="submit">Controleer</button></div></form>`}`);
  $('#lp').onclick=()=>speak(u.af);$('#ls2').onclick=()=>speak(u.af,.6);
  if(r){$('#ln').onclick=()=>{st.i++;st.res=null;V.luister();scrollTo(0,0)};return}
  const check=v=>{const d=dictDiff(v,u.af);st.res={ok:d.ok,acc:d.acc,extra:d.extra,html:d.html,typed:v.trim()};if(d.ok){st.sc++;count()}else buzz('bad');V.luister()};

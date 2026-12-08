@@ -172,12 +172,13 @@ head = f'''<meta charset="utf-8">
 <link rel="preload" href="{fonts['lora-600'][2]}" as="font" type="font/woff" crossorigin>
 <style>{CSS_TEXT}</style>'''
 index = f'''<!doctype html>
-<html lang="nl">
+<html lang="nl" translate="no">
 <head>
 {head}
 <title>Afrikaans Master – leer Afrikaans vanuit het Nederlands</title>
 <meta name="description" content="Gratis Afrikaans leren vanuit het Nederlands: woordkaarten, grammatica, dialogen, verhaaltjes, luisteroefeningen en leerpaden. Werkt ook offline.">
 <meta name="apple-mobile-web-app-title" content="Afrikaans Master">{NOINDEX}
+<meta name="google" content="notranslate">
 <meta property="og:title" content="Afrikaans Master">
 <meta property="og:description" content="Leer Afrikaans vanuit het Nederlands: kaarten, grammatica, dialogen en verhaaltjes.">
 <meta property="og:type" content="website">{CANON}

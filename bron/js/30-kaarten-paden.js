@@ -2,7 +2,7 @@
    Alle bestanden in bron/js worden op volgorde samengevoegd tot één script (één scope). */
 /* ---------- kaarten ---------- */
 V.kaart=()=>{st.q=st.q||'';st.lv=st.lv||'Alles';
- draw(`<h1>Kaarten</h1><div class="stack kstack" style="margin-top:16px"><input type="search" id="s" placeholder="Zoek in Nederlands of Afrikaans" value="${esc(st.q)}" aria-label="Zoeken">
+ draw(`<h1>Kaarten</h1><div class="stack kstack" style="margin-top:16px"><input type="search" id="s" autocomplete="off" spellcheck="false" placeholder="Zoek in Nederlands of Afrikaans…" value="${esc(st.q)}" aria-label="Zoeken">
  <div class="chips" id="lv">${['Alles','Beginner','Intermediate','Advanced','Favorieten'].map(l=>`<button class="chip ${st.lv===l?'on':''}" data-lv="${l}">${l==='Favorieten'?I.star:''}${lvd(l)}</button>`).join('')}</div>
  <div class="row kbtns"><button class="btn soft" data-a="own" style="box-shadow:inset 0 0 0 1.5px var(--hair)">${I.plus}Eigen kaart</button><button class="btn soft" data-pr="1" style="box-shadow:inset 0 0 0 1.5px var(--hair)">${I.print}Spiekbrief</button></div>
  <div class="topics" id="tp" role="group" aria-label="Onderwerpen">${(S.own.length?['Eigen kaarten'].concat(META.cat):META.cat).map(c=>`<button class="topic ${catHue(c)} ${st.cat===c?'on':''}" data-tp="${esc(c)}" aria-pressed="${st.cat===c}"><span class="ti">${catIcon(c)}</span><span>${esc(c)}</span></button>`).join('')}</div>

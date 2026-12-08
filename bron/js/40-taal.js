@@ -83,7 +83,7 @@ V.zin=()=>{const BS=X().BS;st.zm=st.zm||ZM;
 
 /* ---------- reisgids en cultuur ---------- */
 V.reis=()=>{const R=X().REIS;
- draw(`${back('oef','Oefenen')}<h1>Reisgids</h1><p class="muted" style="margin:8px 0 16px">Handige zinnen voor onderweg, met uitspraak.</p><input type="search" id="rq" placeholder="Zoek een zin" aria-label="Zoeken" value="${esc(st.q||'')}"><div class="list grid2" id="rl" style="margin-top:12px"></div>`);
+ draw(`${back('oef','Oefenen')}<h1>Reisgids</h1><p class="muted" style="margin:8px 0 16px">Handige zinnen voor onderweg, met uitspraak.</p><input type="search" id="rq" autocomplete="off" spellcheck="false" placeholder="Zoek een zin…" aria-label="Zoeken" value="${esc(st.q||'')}"><div class="list grid2" id="rl" style="margin-top:12px"></div>`);
  const d=()=>{const q=norm($('#rq').value.trim());const h=R.filter(r=>!q||norm(r.nl+' '+r.af).includes(q)).map(r=>`<div class="li"><span class="grow"><span class="af" style="font-size:1.12rem;display:block">${esc(r.af)}</span><span class="nl">${esc(r.nl)}</span></span>${spk(r.af,'sm')}</div>`).join('');$('#rl').innerHTML=h||'<div class="li muted">Niets gevonden.</div>'};
  d();$('#rq').oninput=d};
 V.cult=()=>{st.tab=st.tab||'weetjes';const x=X();let body='';
