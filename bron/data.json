@@ -1753,7 +1753,7 @@
    "niveau": "Beginner",
    "categorie": "Dieren & safari",
    "nl": "cavia",
-   "af": "marmotjie / cavia",
+   "af": "marmotjie",
    "voorbeeld": "Dit is 'n marmotjie.",
    "tips": "",
    "vbnl": "Het is een cavia."
@@ -5295,7 +5295,7 @@
    "niveau": "Intermediate",
    "categorie": "Feesten & tradities",
    "nl": "oliebollen",
-   "af": "vetkoek / oliebole",
+   "af": "vetkoek / oliebolle",
    "voorbeeld": "In ZA eet ons eerder vetkoek.",
    "tips": "",
    "vbnl": "In Zuid-Afrika eten we liever vetkoek."
@@ -7490,8 +7490,8 @@
    "niveau": "Intermediate",
    "categorie": "Eten & drinken",
    "nl": "theedoek",
-   "af": "droogdoek",
-   "voorbeeld": "Gee my asseblief die droogdoek.",
+   "af": "vadoek",
+   "voorbeeld": "Gee my asseblief die vadoek.",
    "tips": "",
    "vbnl": "Geef me de theedoek, alsjeblieft."
   },
@@ -9038,7 +9038,7 @@
    "niveau": "Intermediate",
    "categorie": "Gezondheid & medisch",
    "nl": "vaccinatie",
-   "af": "inenting / vaksin",
+   "af": "inenting / entstof",
    "voorbeeld": "Die kinders kry hul inenting by die kliniek.",
    "tips": "",
    "vbnl": "De kinderen worden ingeënt in de kliniek."
@@ -9277,8 +9277,8 @@
    "niveau": "Intermediate",
    "categorie": "Kleding & mode",
    "nl": "muts",
-   "af": "muts",
-   "voorbeeld": "Sit jou muts op, dit is koud.",
+   "af": "mus",
+   "voorbeeld": "Sit jou mus op, dit is koud.",
    "tips": "",
    "vbnl": "Zet je muts op, het is koud."
   },
@@ -10779,8 +10779,8 @@
    "niveau": "Intermediate",
    "categorie": "Reis & vervoer",
    "nl": "uitchecken",
-   "af": "uitboek",
-   "voorbeeld": "Ons moet om tienuur uitboek.",
+   "af": "uitteken",
+   "voorbeeld": "Ons moet om tienuur uitteken.",
    "tips": "",
    "vbnl": "We moeten om tien uur uitchecken."
   },
@@ -11979,7 +11979,7 @@
    "niveau": "Intermediate",
    "categorie": "Technologie & online",
    "nl": "oplader",
-   "af": "laaier / lader",
+   "af": "laaier",
    "voorbeeld": "Waar is die laaier?",
    "tips": "",
    "vbnl": "Waar is de oplader?"
@@ -12983,8 +12983,8 @@
    "niveau": "Intermediate",
    "categorie": "Huis & wonen",
    "nl": "behangen",
-   "af": "papierplak",
-   "voorbeeld": "Ons gaan die kamer papierplak.",
+   "af": "uitplak",
+   "voorbeeld": "Ons gaan die kamer uitplak.",
    "tips": "",
    "vbnl": "We gaan de kamer behangen."
   },
@@ -23857,8 +23857,8 @@
    "niveau": "Intermediate",
    "categorie": "Reis & vervoer",
    "nl": "uitchecktijd",
-   "af": "uitboektyd",
-   "voorbeeld": "Wat is die uitboektyd?",
+   "af": "uittekentyd",
+   "voorbeeld": "Hoe laat moet ons uitteken?",
    "tips": "",
    "vbnl": "Hoe laat moeten we uitchecken?"
   },
@@ -23867,8 +23867,8 @@
    "niveau": "Intermediate",
    "categorie": "Reis & vervoer",
    "nl": "laat uitchecken",
-   "af": "laat uitboek",
-   "voorbeeld": "Kan ons laat uitboek?",
+   "af": "laat uitteken",
+   "voorbeeld": "Kan ons laat uitteken?",
    "tips": "",
    "vbnl": "Kunnen we later uitchecken?"
   },
@@ -43858,11 +43858,11 @@
      "nl": "Hallo, u spreekt met Annelie."
     },
     {
-     "af": "Hai Annelie, dis Johan hier.",
+     "af": "Haai Annelie, dis Johan hier.",
      "nl": "Hoi Annelie, met Johan."
     },
     {
-     "af": "Hai! Hoe gaan dit?",
+     "af": "Haai! Hoe gaan dit?",
      "nl": "Hoi! Hoe gaat het?"
     },
     {
@@ -44935,7 +44935,7 @@
      "Ek",
      "wil",
      "graag",
-     "uitboek"
+     "uitteken"
     ]
    },
    {
@@ -52640,7 +52640,7 @@
    },
    {
     "nl": "Hoe laat moet ik uitchecken?",
-    "af": "Hoe laat moet ek uitboek?"
+    "af": "Hoe laat moet ek uitteken?"
    },
    {
     "nl": "Waar is een goed restaurant?",
